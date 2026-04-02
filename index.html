@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caftan & Jellaba Collection</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f2;
+      color: #333;
+    }
+
+    /* Header */
+    #header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 25px;
+      background-color: #fdf3eb;
+      position: sticky;
+      top: 0;
+      border-bottom: 2px solid #e0c8b0;
+      z-index: 1000;
+    }
+
+    #header-img {
+      width: 60px;
+      height: 80px;
+      cursor: pointer;
+    }
+
+    #nav-bar {
+      display: flex;
+      gap: 24px;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      font-weight: 600;
+      color: #5a2d00;
+      font-size: 1.1rem;
+    }
+
+    .nav-link:hover {
+      color: #d45d00;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 70px 20px 90px;
+      background: linear-gradient(to right, #fdf3eb, #fff8f2);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      color: #6b3f00;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      color: #7a5a3e;
+    }
+
+    .btn {
+      background-color: #d45d00;
+      color: white;
+      padding: 12px 32px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    /* Collection Section */
+    .features {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .features h2 {
+      font-size: 2.5rem;
+      color: #5a2d00;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 36px;
+    }
+
+    .card {
+      width: 300px;
+      background-color: #fff;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      border-top-left-radius: 14px;
+      border-top-right-radius: 14px;
+      object-fit: cover;
+      height: 430px;
+    }
+
+    .card h3 {
+      padding: 14px 12px 4px;
+      font-size: 1.3rem;
+      color: #6b3f00;
+    }
+
+    .card p {
+      padding: 0 12px 14px;
+      font-size: 1rem;
+      color: #7a5a3e;
+    }
+
+    /* Video Section */
+    .video-section {
+      text-align: center;
+      background: #fdf6f0;
+      padding: 60px 20px 80px;
+    }
+
+    #video {
+      width: 80%;
+      max-width: 720px;
+      border-radius: 12px;
+      aspect-ratio: 16 / 9;
+    }
+
+    /* Subscribe Form */
+    .subscribe {
+      text-align: center;
+      padding: 70px 20px 100px;
+      background: #fdf3eb;
+    }
+
+    #form {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    #email {
+      padding: 12px;
+      font-size: 1rem;
+      width: 260px;
+      border: 2px solid #d4b9a5;
+      border-radius: 6px;
+    }
+
+    #submit {
+      padding: 12px 26px;
+      background: #d45d00;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #5a2d00;
+      color: white;
+      font-weight: bold;
+      user-select: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+      #video {
+        width: 100%;
+      }
+      #form {
+        flex-direction: column;
+      }
+      #email {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <!-- Logo as image for FCC test -->
+    <img
+  id="header-img"
+  src="https://cdn-icons-png.flaticon.com/512/3081/3081801.png"
+  alt="Long Dress Logo"
+/>
+
+    <!-- Navbar -->
+    <nav id="nav-bar">
+      <a class="nav-link" href="#home">Home</a>
+      <a class="nav-link" href="#collection">Collection</a>
+      <a class="nav-link" href="#subscribe">Subscribe</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Discover Stunning Caftans & Jellabas</h1>
+    <p>Explore our exclusive collection of handcrafted traditional fashion.</p>
+    <a href="#collection" class="btn">Shop the Collection</a>
+  </section>
+
+  <!-- Collection -->
+  <section id="collection" class="features">
+    <h2>Featured Caftan Styles</h2>
+    <div class="cards">
+
+      <div class="card">
+        <img
+          src="https://saphircaftan.com/wp-content/uploads/2026/02/5a418d3a-4b1c-440a-951f-bec654b61a1e-450x800.jpg"
+          alt="Caftan Style 1"
+        />
+        <h3>Elegant Bridal Caftan</h3>
+        <p>True elegance for weddings and special events.</p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://hindboutik.com/wp-content/uploads/2024/12/fairouz-bleu-roi-2.webp"
+          alt="Caftan Style 2"
+        />
+        <h3>Royal Blue Caftan</h3>
+        <p>Chic and bold, perfect for festive nights.</p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://us.bouchrafilalilahlou.com/cdn/shop/products/custom_resized_45d05403-95e0-4baa-854a-7d172051fc07-2.jpg?crop=region&crop_height=1598&crop_left=0&crop_top=175&crop_width=1279&v=1632782818&width=1279"
+          alt="Caftan Style 3"
+        />
+        <h3>Luxury Embroidered Caftan</h3>
+        <p>Rich design and comfort combined.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="video-section">
+    <h2>Behind the Craft</h2>
+    <iframe
+      id="video"
+      src="https://www.youtube.com/embed/_IxvuKGkoWA"
+      title="Caftan & Jellaba Fashion Showcase"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+  </section>
+
+  <!-- Subscribe Form -->
+  <section id="subscribe" class="subscribe">
+    <h2>Subscribe for New Arrivals & Offers</h2>
+    <form id="form" action="https://www.freecodecamp.com/email-submit" method="POST">
+      <input id="email" name="email" type="email" placeholder="Enter your email" required />
+      <input id="submit" type="submit" value="Subscribe" />
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Caftan & Jellaba Fashion | All Rights Reserved
+  </footer>
+
+</body>
+</html>
